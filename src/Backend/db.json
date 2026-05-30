@@ -1,0 +1,71 @@
+{
+  "all_users": [
+    {
+      "id": "f9ea",
+      "username": "Saurav",
+      "email": "saurav@gmail.com",
+      "password": "Saurav@123",
+      "isSubscribe": false,
+      "confirmPassword": "Saurav@123",
+      "PhoneNo": "2101010101",
+      "userImage": "http://res.cloudinary.com/dasa3kzyf/image/upload/v1772470896/fkbjfsp58wyw5bznz62o.png",
+      "githubLink": "https://github.com/sauravnegi007",
+      "linkedIn": "https://linkedin.com/sauravnegi007",
+      "dob": "2018",
+      "gender": "male",
+      "professionalSummary": "summaryyy",
+      "eduction": {
+        "degree": {
+          "university": "Harvard university",
+          "degreeName": "B.tech",
+          "degreeYop": "2029",
+          "degreePercentage": "33"
+        },
+        "diploma": {
+          "diplomaBoard": "",
+          "diplomaName": "",
+          "diplomaYop": "",
+          "diplomaPercentage": ""
+        },
+        "intermediate": {
+          "interBoard": "",
+          "interYop": "",
+          "interPercentage": ""
+        },
+        "highSchool": {
+          "highSchoolBoard": "",
+          "highSchoolYop": "",
+          "highSchoolPercentage": ""
+        }
+      },
+      "experience": [
+        {
+          "companyName": "My Company",
+          "dateOfJoin": "31-02-2028",
+          "dateOfRelease": "",
+          "role": "Associate software engineer",
+          "description": "Full Stack developer with hand on practice on projects"
+        }
+      ],
+      "address": {
+        "city": "Kotdwara",
+        "state": "Uttarakhand",
+        "country": "India",
+        "completeAddress": "house no 007, Kotdwara ,Uttarakhand, india "
+      },
+      "role": "user",
+      "certificates": [],
+      "skills": [],
+      "projects": [
+        {
+          "projectName": "",
+          "description": "",
+          "techStack": ""
+        }
+      ]
+    },
+    {
+      "id": "1d7d"
+    }
+  ]
+}

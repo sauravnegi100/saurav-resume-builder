@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+:root{
+    --primary-color:#eee;
+    --secondary-color:#fff;
+    --accent-color:#2563eb;
+    --hover-button:#0e52e5;
+   
+    --text-accent:#fff;
+    --text-accent2:#000;
+    --border-accent:#dcdbdb;
+}
+
+#mobileViewUl .active span{
+    color: var(--text-accent);
+}
+
+#mobileViewUl .active{
+    background-color: var(--accent-color);
+    color: var(--text-accent);
+    border-radius: 5px;
+    padding: 0 5px;
+    
+
+}
+
+#userSideBarUl .active span{
+    color: white;
+    text-wrap: nowrap;
+}
+
+#userSideBarUl .active{
+    background-color: var(--accent-color);
+    padding: 2px 7px;
+    color: white;
+    border-radius: 5px;
+}
